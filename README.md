@@ -13,6 +13,9 @@ Autor: **Mariano Penalva Vázquez**
 
 ---
 
+![Captura de la landing page](https://i.imgur.com/7zX8BAg.png)
+
+
 ## Características
 
 - **Arquitectura desacoplada en tres capas**: separación estricta entre cliente web (React), API REST (NestJS) y base de datos en la nube (Supabase), sin exponer credenciales ni reglas de negocio en el navegador.
