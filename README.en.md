@@ -13,6 +13,9 @@ Author: **Mariano Penalva Vázquez**
 
 ---
 
+![Captura de la landing page](https://i.imgur.com/7zX8BAg.png)
+
+
 ## Features
 
 - **Decoupled three-tier architecture**: strict separation between the web client (React), REST API (NestJS), and cloud database (Supabase), keeping credentials and business logic off the browser.
