@@ -1,11 +1,13 @@
-# TFG — Aplicación Web Full-Stack (React, TypeScript, NestJS y Supabase)
+# CoreFlow Platform
+
+🇬🇧 [Read this in English](README.en.md)
 
 ![Versión](https://img.shields.io/badge/versi%C3%B3n-1.0.0-c0262d)
 ![Frontend](https://img.shields.io/badge/Frontend-React%20%2B%20Vite%20%2B%20TS-2563eb)
 ![Backend](https://img.shields.io/badge/Backend-NestJS%20%2B%20TS-e0234e)
 ![Base de datos](https://img.shields.io/badge/Datos-Supabase-3ecf8e)
 
-Aplicación web full-stack desarrollada como **Trabajo de Fin de Grado (DAW)**. El sistema separa de forma limpia la capa visual, la lógica de negocio y la persistencia de datos en la nube, permitiendo gestionar usuarios, sesiones autenticadas con tokens JWT y operaciones CRUD persistentes desde una interfaz moderna desplegada en producción.
+Aplicación web full-stack para gestionar usuarios, sesiones autenticadas con JWT y datos persistentes en la nube mediante una arquitectura desacoplada en tres capas. El cliente web en React y TypeScript se comunica a través de una API REST modular en NestJS con persistencia en Supabase, desplegados de forma independiente en producción.
 
 Autor: **Mariano Penalva Vázquez**
 
@@ -15,7 +17,7 @@ Autor: **Mariano Penalva Vázquez**
 
 - **Arquitectura desacoplada en tres capas**: separación estricta entre cliente web (React), API REST (NestJS) y base de datos en la nube (Supabase), sin exponer credenciales ni reglas de negocio en el navegador.
 - **Autenticación y control de sesión con JWT**
-  - Registro e inicio de sesión de usuarios validados en servidor.
+  - Registro e inicio de sesión de usuarios validados en el servidor.
   - Firma y verificación de tokens mediante clave secreta (`JWT_SECRET`) en el backend.
   - Persistencia de sesión en cliente e inyección automática de cabeceras `Authorization: Bearer <token>` en cada petición protegida.
 - **Cliente HTTP centralizado (`api.ts`)**: envoltorio único (`apiFetch`) sobre `fetch` que gestiona la URL base del entorno, cabeceras JSON, tokens de sesión y parseo homogéneo de respuestas y errores HTTP.
@@ -38,8 +40,8 @@ Autor: **Mariano Penalva Vázquez**
 
 1. Clona este repositorio:
    ```bash
-   git clone https://github.com/marianopenalva/TFG.git
-   cd TFG
+   git clone https://github.com/marianopenalva/coreflow-platform.git
+   cd coreflow-platform
    ```
 2. Instala las dependencias del servidor (backend):
    ```bash
@@ -108,7 +110,7 @@ Autor: **Mariano Penalva Vázquez**
 ## Estructura del proyecto
 
 ```text
-TFG/
+coreflow-platform/
 ├── backend/                        # API REST en NestJS + TypeScript
 │   ├── src/
 │   │   ├── main.ts                 # Arranque del servidor, puerto dinámico y configuración CORS
@@ -161,4 +163,4 @@ El diseño del proyecto permite ampliar tanto sus capacidades funcionales como s
 
 ## Licencia
 
-Proyecto académico desarrollado como Trabajo de Fin de Grado en Desarrollo de Aplicaciones Web (DAW).
+Proyecto desarrollado como Trabajo de Fin de Grado en Desarrollo de Aplicaciones Web (DAW).
